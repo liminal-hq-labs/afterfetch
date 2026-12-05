@@ -14,6 +14,12 @@ Afterfetch prints a short, neofetch-style summary of the system it runs on, besi
 
 > **Status:** experimental, no releases. The Linux x86_64 and i586 builds run; all eight logos are drawn, and the program draws them once the core's decoder lands. The Win32 i586 and x86_64 builds run under Wine and the ARM64 one builds (it runs on CI only), and the other platforms are not started.
 
+## Screenshots
+
+![Afterfetch's output in an 80-column terminal on Linux: a small Afterglow sun in orange and gold above a red horizon with a few stars, beside the user and host name, a rule, and the rows OS, Kernel, Uptime, CPU, Memory, Desktop, Terminal and Shell, then two rows of sixteen colour swatches](docs/images/afterfetch-linux-x86_64-truecolour.png)
+
+*The real output of the Linux x86_64 build, 31,360 bytes, run in an 80 × 24 terminal with true colour, then drawn from the exact bytes it wrote: each cell's colour and character come from the program's escape codes. The CPU row is cut at 80 columns, as the program does. This is the one build shown; the other platforms' logos are in [docs/preview.md](docs/preview.md), where they are drawn from sample facts, not captured from a run. The picture is for a dark terminal, and there is no light variant.*
+
 ## What it's for
 
 - Seeing at a glance what a machine is, from a DOS box to a macOS laptop.
